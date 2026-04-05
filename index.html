@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Escola Virtual</title>
+    <style>
+       
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap');
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f4f7f6;
+            color: #333;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+            margin: 0;
+        }
+
+        .form-container {
+            background-color: #ffffff;
+            padding: 30px 40px;
+            border-radius: 10px;
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+            max-width: 500px;
+            width: 100%;
+        }
+
+        h1 {
+            text-align: center;
+            color: #2c3e50;
+            margin-bottom: 5px;
+            font-size: 24px;
+        }
+
+        h2 {
+            font-size: 18px;
+            color: #34495e;
+            margin-top: 25px;
+            margin-bottom: 15px;
+            border-bottom: 2px solid #ecf0f1;
+            padding-bottom: 5px;
+        }
+
+        .form-group {
+            margin-bottom: 15px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: 500;
+            font-size: 14px;
+        }
+
+        input[type="text"],
+        input[type="date"],
+        input[type="email"],
+        select {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            box-sizing: border-box; 
+            font-family: 'Inter', sans-serif;
+            transition: border-color 0.3s;
+        }
+
+        input[type="text"]:focus,
+        input[type="date"]:focus,
+        input[type="email"]:focus,
+        select:focus {
+            border-color: #3498db;
+            outline: none;
+        }
+
+        .radio-group, .checkbox-group {
+            margin-bottom: 8px;
+            display: flex;
+            align-items: center;
+        }
+
+        .radio-group input, .checkbox-group input {
+            margin-right: 10px;
+            cursor: pointer;
+        }
+
+        .radio-group label, .checkbox-group label {
+            cursor: pointer;
+            font-size: 14px;
+        }
+
+        input[type="submit"] {
+            width: 100%;
+            background-color: #3498db;
+            color: white;
+            padding: 12px;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            margin-top: 20px;
+            transition: background-color 0.3s;
+        }
+
+        input[type="submit"]:hover {
+            background-color: #2980b9;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="form-container">
+        <h1>Formulário de Pré-Matrícula</h1>
+        
+        <form action="#" method="POST">
+            
+            <h2>Dados Pessoais</h2>
+            
+            <div class="form-group">
+                <label for="campo_nome">Nome Completo:</label>
+                <input id="campo_nome" name="nome" type="text" placeholder="Digite seu nome">
+            </div>
+
+            <div class="form-group">
+                <label for="campo_idade">Data de Nascimento:</label>
+                <input id="campo_idade" name="data_nascimento" type="date">
+            </div>
+
+            <div class="form-group">
+                <label for="nome_pai">Nome do Pai:</label>
+                <input id="nome_pai" name="nome_pai" type="text" placeholder="Digite o nome do seu pai">
+            </div>
+
+            <div class="form-group">
+                <label for="nome_mae">Nome da Mãe:</label>
+                <input id="nome_mae" name="nome_mae" type="text" placeholder="Digite o nome da sua mãe">
+            </div>
+
+            <div class="form-group">
+                <label for="campo_email">E-mail:</label>
+                <input id="campo_email" name="email" type="email" placeholder="Digite seu melhor e-mail">
+            </div>
+
+            <h2>Informações de Matrícula</h2>
+            
+            <div class="form-group">
+                <label for="nivel-ensino">Nível de Ensino:</label>
+                <select name="ensino" id="nivel-ensino">
+                    <option value="" disabled selected>Selecione uma opção...</option>
+                    <option value="fundamental">Ensino Fundamental</option>
+                    <option value="medio">Ensino Médio</option>
+                    <option value="superior">Ensino Superior</option>
+                    <option value="pos">Pós-Graduação</option>
+                </select>
+            </div>
+
+            <h2>Turno Desejado</h2>
+            
+            <div class="radio-group">
+                <input id="campo_manha" name="turno" value="manha" type="radio">
+                <label for="campo_manha">Manhã</label>
+            </div>
+            <div class="radio-group">
+                <input id="campo_tarde" name="turno" value="tarde" type="radio">
+                <label for="campo_tarde">Tarde</label>
+            </div>
+            <div class="radio-group">
+                <input id="campo_noite" name="turno" value="noite" type="radio">
+                <label for="campo_noite">Noite</label>
+            </div>
+
+            <h2>Atividades Extracurriculares</h2>
+            
+            <div class="checkbox-group">
+                <input id="campo_luta" name="atividades" value="artes_marciais" type="checkbox">
+                <label for="campo_luta">Artes Marciais</label>
+            </div>
+            <div class="checkbox-group">
+                <input id="campo_danca" name="atividades" value="danca" type="checkbox">
+                <label for="campo_danca">Dança</label>
+            </div>
+            <div class="checkbox-group">
+                <input id="campo_violao" name="atividades" value="violao" type="checkbox">
+                <label for="campo_violao">Violão</label>
+            </div>
+
+            <input type="submit" value="Enviar Formulário">
+
+        </form>
+    </div>
+
+</body>
+</html>
